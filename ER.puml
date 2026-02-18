@@ -1,0 +1,4 @@
+@startuml
+entity "Entity01" as e01 {
+}
+@enduml
